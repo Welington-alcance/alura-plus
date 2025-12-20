@@ -62,3 +62,80 @@ body {
     font-weight: 400;
     color: var(--color-secondary);
 }
+
+.plataforma{
+    height: 100vh;
+
+    display: flex;
+    align-items: center;
+
+    padding: 0 15rem;
+
+    gap: 10rem;
+}
+
+.plataforma__content{
+    display: flex;
+    flex-direction: column;
+}
+
+.plataforma__content--h2{
+    font-family: var(--font-primary);
+    font-size: 4.8rem;
+    font-weight: bold;
+    color: var(--color-primary);
+}
+
+.plataforma__content--p{
+    font-family: var(--font-primary);
+    font-size: 1.6rem;
+    font-weight: 400;
+    color: var(--color-secondary);
+}
+
+.cta{
+    height: 100vh;
+
+    display: flex;
+    align-items: center;
+
+    padding: 0 12rem;
+
+    gap: 10rem;
+}
+
+.cta__content{
+    display: flex;
+    flex-direction: column;
+    gap: 1.6rem;
+}
+
+.cta__content--p{
+    font-family: var(--font-primary);
+    font-size: 1.6rem;
+    font-weight: 400;
+    color: var(--color-secondary);
+}
+
+.cta__content--btn{
+    background-color: var(--color-btn);
+
+    width: 16.2rem;
+    padding: 2rem 0;
+    border-radius: 0.8rem;
+
+    font-family: var(--font-primary);
+    font-size: 1.6rem;
+    font-weight: 400;
+    color: var(--color-white);
+    
+    text-align: center;
+}
+
+.plataforma__2{
+    gap: 5rem;
+}
+
+.img--2{
+    max-height: 32.4rem;
+}
