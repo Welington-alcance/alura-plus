@@ -1,0 +1,11 @@
+.chance__color:hover{
+    color: var(--color-btn);
+}
+
+.chance__btn--cta:hover{
+    background-color: transparent;
+    border: 0.1rem solid var(--color-btn);
+    width: 24.4rem;
+
+}
+

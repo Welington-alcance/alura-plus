@@ -122,6 +122,7 @@ body {
 
     width: 16.2rem;
     padding: 2rem 0;
+    border: 0.1rem solid var(--color-btn);
     border-radius: 0.8rem;
 
     font-family: var(--font-primary);
@@ -130,6 +131,8 @@ body {
     color: var(--color-white);
     
     text-align: center;
+
+    transition: 0.8s;
 }
 
 .plataforma__2{
@@ -138,4 +141,59 @@ body {
 
 .img--2{
     max-height: 32.4rem;
+}
+
+.device{
+    text-align: center;
+    margin-top: 8rem;
+}
+
+.device__h2{
+    font-family: var(--font-primary);
+    font-size: 4.8rem;
+    font-weight: bold;
+    color: var(--color-primary);
+}
+
+.device__list{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 4rem 0 14.5rem 0;
+}
+
+.device__list--itens{
+    font-family: var(--font-primary);
+    font-size: 2rem;
+    font-weight: bold;
+    color: var(--color-primary);
+}
+
+.footer{
+    text-align: center;
+    padding: 0 15rem;
+}
+
+.footer__list{
+    display: flex;
+    justify-content: center;
+    gap: 1.6rem;
+
+    margin-top: 4rem;
+    margin-bottom: 2.4rem;
+}
+
+.footer__list--itens{
+    color: var(--color-primary);
+    font-family: var(--font-primary);
+    font-size: 1.6rem;
+    font-weight: 300;
+}
+
+.footer__p{
+    color: var(--color-secondary);
+    margin: 2rem 0;
+    font-family: var(--font-primary);
+    font-size: 1.2rem;
+    font-weight: 200;
 }

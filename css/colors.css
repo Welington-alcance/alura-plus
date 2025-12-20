@@ -8,4 +8,9 @@
     --color-background: #00030C;
 
     --color-btn: #167BF7;
+
+    --link-default: #1E90FF;
+    --link-visited: #6A5ACD;
+    --link-hover: #00BFFF;
+    --link-active: #104E8B;
 }
